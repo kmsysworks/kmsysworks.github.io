@@ -149,4 +149,44 @@ window.KM_PORTFOLIO = [
       }
     ]
   },
+  {
+    "id": "marketing-data-reporting",
+    "title": "マーケティングデータ集計・レポート出力システム",
+    "title_en": "Marketing Data Aggregation and Reporting System",
+    "description": "食品メーカー向けに、製品のフィールドテスト結果を取り込み、条件別に集計してExcelへ出力するシステムを開発しました。 担当者は、期間・年代・地域・初回媒体など9項目の条件を画面上で組み合わせ、該当する明細を確認できます。絞り込んだ結果は、媒体コード別の件数と割合をまとめたExcel集計表として出力でき、製品への反応をさまざまな切り口で比較し、マーケティング施策を検討するための資料として活用できます。 掲載画像は架空データを使用したイメージです。",
+    "description_en": "I developed a Microsoft Access system for a food manufacturer to import product field-test data, filter the records, and export summary reports to Excel. Staff can combine nine filters, including date range, age group, region, and acquisition channel. They can review the matching records on screen and export an Excel report showing counts and percentages by channel code. This lets the marketing team compare product responses across different segments and use the findings to plan future campaigns. Images illustrate the workflow using fictional data.",
+    "technologies": "Microsoft Access / Excel",
+    "features": [
+      "フィールドテスト結果の取り込み",
+      "9項目の組み合わせ検索と該当明細の表示",
+      "媒体コード別の件数・割合の集計とExcel出力"
+    ],
+    "features_en": [
+      "Import field-test data",
+      "Combine nine filters and review matching records",
+      "Summarize counts and percentages by channel code and export to Excel"
+    ],
+    "role": "データ取り込み、条件検索、集計、Excel出力を一人で新規開発",
+    "role_en": "Sole developer. Built the data import, filtering, aggregation, and Excel export features from scratch.",
+    "image": "assets/project-04/01-filter-screen.png",
+    "imageAlt": "集計条件の設定と該当明細（架空データ）",
+    "imageAlt_en": "Filter settings and matching records (fictional data)",
+    "screenshots": [
+      {
+        "image": "assets/project-04/01-filter-screen.png",
+        "imageAlt": "集計条件の設定と該当明細（架空データ）",
+        "imageAlt_en": "Filter settings and matching records (fictional data)"
+      },
+      {
+        "image": "assets/project-04/02-excel-summary.png",
+        "imageAlt": "媒体コード別の件数と割合を示すExcel集計表（架空データ）",
+        "imageAlt_en": "Excel summary of counts and percentages by channel code (fictional data)"
+      },
+      {
+        "image": "assets/project-04/03-source-data.png",
+        "imageAlt": "取り込み元の明細（架空データ）",
+        "imageAlt_en": "Source records for import (fictional data)"
+      }
+    ]
+  },
 ];
