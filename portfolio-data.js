@@ -173,6 +173,11 @@ window.KM_PORTFOLIO = [
     "imageAlt_en": "Filter settings and matching records (fictional data)",
     "screenshots": [
       {
+        "image": "assets/project-04/03-source-data.png",
+        "imageAlt": "取り込み元の明細（架空データ）",
+        "imageAlt_en": "Source records for import (fictional data)"
+      },
+      {
         "image": "assets/project-04/01-filter-screen.png",
         "imageAlt": "集計条件の設定と該当明細（架空データ）",
         "imageAlt_en": "Filter settings and matching records (fictional data)"
@@ -181,11 +186,6 @@ window.KM_PORTFOLIO = [
         "image": "assets/project-04/02-excel-summary.png",
         "imageAlt": "媒体コード別の件数と割合を示すExcel集計表（架空データ）",
         "imageAlt_en": "Excel summary of counts and percentages by channel code (fictional data)"
-      },
-      {
-        "image": "assets/project-04/03-source-data.png",
-        "imageAlt": "取り込み元の明細（架空データ）",
-        "imageAlt_en": "Source records for import (fictional data)"
       }
     ]
   },
