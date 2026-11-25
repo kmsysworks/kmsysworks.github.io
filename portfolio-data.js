@@ -189,4 +189,42 @@ window.KM_PORTFOLIO = [
       }
     ]
   },
+  {
+    "id": "home-visit-schedule",
+    "title": "往診予定表作成ツール",
+    "title_en": "Home Visit Schedule Generator",
+    "description": "在宅医療機関向けに、業務Webアプリから受け取ったJSON形式の往診データを、月間のExcel往診予定表に変換するツールを開発しました。日付・午前／午後・担当医ごとに患者の予定を配置し、医師数や患者数に応じて表の列・行を自動で追加します。掲載例では、JSONの往診データが予定表のどの欄に入るかを、月曜から金曜までの1週間分の表で示しています。掲載画像は架空データによる機能イメージです。",
+    "description_en": "I developed an Excel VBA tool for a home healthcare provider that converts JSON data from its scheduling web application into a monthly Excel schedule. The tool groups patient visits by date, AM or PM, and doctor, adding rows and columns as needed. The Monday-to-Friday example shows how individual JSON records map to cells in the schedule. The illustrations use fictional data.",
+    "technologies": "Microsoft Excel / VBA / JSON",
+    "features": [
+      "業務Webアプリから受け取ったJSON形式の往診データを取り込み",
+      "日付・午前／午後・担当医別の月間予定表を作成し、必要に応じて行・列を追加"
+    ],
+    "features_en": [
+      "Import visit data supplied as JSON by the scheduling web application",
+      "Generate a monthly schedule by date, AM or PM, and doctor, with rows and columns added as needed"
+    ],
+    "role": "Excel VBAツールの新規開発を担当。JSONの読み込みと予定表の生成を実装。",
+    "role_en": "Developed the Excel VBA tool from scratch, implementing JSON import and schedule generation.",
+    "image": "assets/project-05/03-excel-schedule.png",
+    "imageAlt": "日付・午前／午後・担当医別のExcel往診予定表（架空データ）",
+    "imageAlt_en": "Excel visit schedule grouped by date, AM or PM, and doctor (fictional data)",
+    "screenshots": [
+      {
+        "image": "assets/project-05/00-import-workflow.png",
+        "imageAlt": "業務WebアプリからExcel VBAに往診予定データを取り込む流れ（架空データ）",
+        "imageAlt_en": "Workflow for importing visit schedule data into Excel VBA (fictional data)"
+      },
+      {
+        "image": "assets/project-05/01-json-import.png",
+        "imageAlt": "業務Webアプリから受け取る往診予定JSONの取り込み（架空データ）",
+        "imageAlt_en": "Importing visit schedule data from JSON (fictional data)"
+      },
+      {
+        "image": "assets/project-05/03-excel-schedule.png",
+        "imageAlt": "日付・午前／午後・担当医別のExcel往診予定表（架空データ）",
+        "imageAlt_en": "Excel visit schedule grouped by date, AM or PM, and doctor (fictional data)"
+      }
+    ]
+  },
 ];
