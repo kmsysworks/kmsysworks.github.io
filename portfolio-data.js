@@ -229,33 +229,33 @@ window.KM_PORTFOLIO = [
   },
   {
     "id": "integration-test-progress",
-    "title": "総合テスト進捗管理ツール",
-    "title_en": "System Integration Test Progress Tracking Tool",
-    "description": "Microsoft Teams（SharePoint）上に分散した工場別のExcelファイルから、テスト項目と実施状況を自動で取り込み、1つのシートに集約するツールです。精密機器メーカーの全社ERP導入に伴う総合テストのために開発しました。Teamsで共有されているテスト仕様書や予定表の保存先情報を取得し、Excel VBAで各ファイルから必要なデータを読み込みます。Accessでデータの確認・修正や集計を行い、前回と今回を比較できる進捗集計表、工場別の進捗グラフ、当日までの作業と完了状況を確認する朝会資料をExcelに出力します。掲載画像は架空データを使った機能イメージです。",
-    "description_en": "This tool automatically collects test items and execution status from plant-specific Excel workbooks shared in Microsoft Teams and stored in SharePoint, then consolidates the data into a single worksheet. It was developed to track system integration testing during a company-wide ERP rollout at a precision equipment manufacturer. The tool retrieves the locations of shared test specifications and schedules, and Excel VBA imports the required data from each workbook. Access supports review, corrections, and aggregation. The tool exports Excel summaries comparing the latest and previous results, progress charts by plant, and morning meeting reports showing tasks due by the meeting date and their completion status. The illustrations use fictional data.",
+    "title": "システム導入テスト進捗管理ツール",
+    "title_en": "System Implementation Test Progress Tracking Tool",
+    "description": "Microsoft Teams（SharePoint）上に分散した事業所別のExcelファイルから、テスト項目と実施状況を自動で取り込み、1つのシートに集約するツールです。生産機器メーカーの全社システム導入時の導入テストのために開発しました。Teamsで共有されているテスト仕様書や予定表の保存先情報を取得し、Excel VBAで各ファイルから必要なデータを読み込みます。Accessでデータの確認・修正や集計を行い、前回と今回を比較できる進捗集計表、事業所別の進捗グラフ、当日までの作業と完了状況を確認する日次会議資料をExcelに出力します。掲載画像は架空データを使った機能イメージです。",
+    "description_en": "This tool automatically collects test items and execution status from site-specific Excel workbooks shared in Microsoft Teams and stored in SharePoint, then consolidates the data into a single worksheet. It was developed to track system implementation testing during a company-wide ERP rollout at a precision equipment manufacturer. The tool retrieves the locations of shared test specifications and schedules, and Excel VBA imports the required data from each workbook. Access supports review, corrections, and aggregation. The tool exports Excel summaries comparing the latest and previous results, progress charts by site, and daily meeting reports showing tasks due by the meeting date and their completion status. The illustrations use fictional data.",
     "technologies": "Microsoft Teams / SharePoint / Microsoft Excel / VBA / Microsoft Access",
     "features": [
-      "Teams（SharePoint）上の工場別Excelの保存先情報を取得し、Excel VBAでテスト項目と実施状況を1つのシートに自動集約",
+      "Teams（SharePoint）上の事業所別Excelの保存先情報を取得し、Excel VBAでテスト項目と実施状況を1つのシートに自動集約",
       "集約シートをAccessのリンクテーブルとして参照し、対象データを検索・修正してExcelへ出力",
-      "工場別・項目別の進捗集計表と、計画・実績を比較する工場別グラフを出力",
-      "当日までの作業と完了状況を日付別に確認できる朝会資料を出力"
+      "事業所別・項目別の進捗集計表と、計画・実績を比較する事業所別グラフを出力",
+      "当日までの作業と完了状況を日付別に確認できる日次会議資料を出力"
     ],
     "features_en": [
-      "Retrieve the locations of plant-specific workbooks shared in Teams and stored in SharePoint, then use Excel VBA to consolidate test items and execution status into a single worksheet",
+      "Retrieve the locations of site-specific workbooks shared in Teams and stored in SharePoint, then use Excel VBA to consolidate test items and execution status into a single worksheet",
       "Link the consolidated Excel sheet into Access to filter and correct records and export them to Excel",
-      "Export summaries by plant and test item, along with charts comparing planned and actual progress by plant",
-      "Export a morning meeting report showing tasks due by the meeting date and their completion status"
+      "Export summaries by site and test item, along with charts comparing planned and actual progress by site",
+      "Export a daily meeting report showing tasks due by the meeting date and their completion status"
     ],
     "role": "Teams（SharePoint）上のExcelからのデータ取得・集約と、Accessによるデータ管理・集計・Excel資料出力を開発。",
     "role_en": "Developed the Excel VBA workflow for importing and consolidating data from workbooks shared in Teams and stored in SharePoint, along with the Access features for data management, aggregation, and Excel reporting.",
     "image": "assets/project-06/01-workflow.png",
-    "imageAlt": "Teams（SharePoint）上の工場別Excelから進捗資料を作成する流れ（公開用イメージ）",
-    "imageAlt_en": "Workflow from plant workbooks shared in Teams and stored in SharePoint to Excel progress reports (illustrative example)",
+    "imageAlt": "Teams（SharePoint）上の事業所別Excelから進捗資料を作成する流れ（公開用イメージ）",
+    "imageAlt_en": "Workflow from site workbooks shared in Teams and stored in SharePoint to Excel progress reports (illustrative example)",
     "screenshots": [
       {
         "image": "assets/project-06/01-workflow.png",
-        "imageAlt": "Teams（SharePoint）上の工場別Excelから進捗資料を作成する流れ（公開用イメージ）",
-        "imageAlt_en": "Workflow from plant workbooks shared in Teams and stored in SharePoint to Excel progress reports (illustrative example)"
+        "imageAlt": "Teams（SharePoint）上の事業所別Excelから進捗資料を作成する流れ（公開用イメージ）",
+        "imageAlt_en": "Workflow from site workbooks shared in Teams and stored in SharePoint to Excel progress reports (illustrative example)"
       },
       {
         "image": "assets/project-06/02-access-review.png",
@@ -269,13 +269,13 @@ window.KM_PORTFOLIO = [
       },
       {
         "image": "assets/project-06/04-progress-chart.png",
-        "imageAlt": "工場別の計画・実績を示す進捗グラフ（公開用イメージ）",
-        "imageAlt_en": "Plant progress chart comparing planned and actual test completions (illustrative example)"
+        "imageAlt": "事業所別の計画・実績を示す進捗グラフ（公開用イメージ）",
+        "imageAlt_en": "Site progress chart comparing planned and actual test completions (illustrative example)"
       },
       {
         "image": "assets/project-06/05-morning-report.png",
-        "imageAlt": "日付別の作業と完了状況を示す朝会資料（公開用イメージ）",
-        "imageAlt_en": "Morning meeting report showing tasks and completion status by date (illustrative example)"
+        "imageAlt": "日付別の作業と完了状況を示す日次会議資料（公開用イメージ）",
+        "imageAlt_en": "Daily meeting report showing tasks and completion status by date (illustrative example)"
       }
     ]
   },
